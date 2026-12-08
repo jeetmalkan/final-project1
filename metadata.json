@@ -1,0 +1,6 @@
+{
+  "name": "R P Tours & Travels",
+  "description": "Family-friendly domestic tours, specialized Indian pilgrimages, flight bookings, and cosy heritage hotels curated by R P Tours & Travels in Rajkot, Gujarat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

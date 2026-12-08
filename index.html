@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Packages, Flights &amp; Hotels — R P Tours &amp; Travels</title>
+  <meta name="description" content="Family-friendly domestic tours, specialized Indian pilgrimages, flight bookings, and cosy heritage hotels curated by R P Tours &amp; Travels in Rajkot, Gujarat.">
+  <meta property="og:title" content="Travel Packages, Flights &amp; Hotels — R P Tours &amp; Travels">
+  <meta property="og:description" content="Thoughtfully paced domestic India tours, sacred pilgrimages, flights, and senior-friendly hotels from Rajkot.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- Header & Full-Screen Mega-Menu -->
+  <header id="header">
+    <div id="mega-menu" aria-hidden="true">
+      <div class="mega-menu-inner">
+        <img src="./assets/images/service_sky_clouds.jpg" alt="Airplane wing soaring above calm blue morning sky" class="mega-menu-bg" referrerpolicy="no-referrer">
+        <div class="mega-menu-scrim"></div>
+
+        <nav id="header-navigation" aria-label="Main Menu">
+          <ul id="menu-main-menu">
+            <li><a href="./index.html#travel-packages">Travel Packages</a></li>
+            <li class="menu-item-has-children">
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-label="Toggle Services Menu"></button>
+              <a href="./index.html#services-section">Services</a>
+              <ul class="sub-menu">
+                <li><a href="./pages/flights.html">Flights</a></li>
+                <li><a href="./pages/hotels.html">Hotels</a></li>
+                <li><a href="./index.html#travel-packages">Pilgrimages</a></li>
+              </ul>
+            </li>
+            <li><a href="./pages/flights.html">Flight Desk</a></li>
+            <li><a href="./pages/hotels.html">Hotel Stays</a></li>
+            <li><a href="./pages/contact.html">Contact Us</a></li>
+            <li><a href="./pages/plan-your-trip.html">Plan Your Trip</a></li>
+          </ul>
+        </nav>
+
+        <div class="mega-menu-social">
+          <ul>
+            <li><a href="https://www.instagram.com/rptourstravels9/" target="_blank" rel="noopener noreferrer">Instagram (@rptourstravels9)</a></li>
+            <li><a href="https://maps.app.goo.gl/gvNuukCxGhKwdJrs9" target="_blank" rel="noopener noreferrer">Google Maps · Rajkot</a></li>
+            <li><a href="./pages/contact.html">Office Desk</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-bar">
+      <a href="./index.html" class="brand-link" aria-label="R P Tours & Travels Home">
+        <img src="./assets/aistudio/58b088e4-0328-4bb4-bf6c-9c93a20409a4_b342d6f6.jpg" alt="R P Tours &amp; Travels" class="brand-logo">
+      </a>
+
+      <nav class="top-nav" aria-label="Primary Navigation">
+        <a href="#travel-packages" class="is-current">Tours</a>
+        <a href="./pages/flights.html">Flights</a>
+        <a href="./pages/hotels.html">Hotels</a>
+        <a href="./pages/contact.html">Contact</a>
+      </nav>
+
+      <div id="header-right">
+        <a href="./pages/plan-your-trip.html" class="button-wrapper header-cta">
+          <span class="button-label">Plan Your Trip</span>
+          <span class="arrow-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#262262" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+        <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mega-menu">
+          <span class="menu-line top"></span>
+          <span class="menu-line mid"></span>
+          <span class="menu-line bot"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric Collage Hero (#inner-hero) -->
+    <section id="inner-hero">
+      <div class="inner-hero-stage">
+        <div class="hero-frame inner-hero-landscape reveal reveal-top" data-parallax="0.14">
+          <img src="./assets/images/hero_lake_palace.jpg" alt="Taj Lake Palace floating serenely on Lake Pichola in Udaipur" referrerpolicy="no-referrer">
+        </div>
+
+        <div class="hero-frame inner-hero-square reveal reveal-left" data-parallax="-0.1">
+          <img src="./assets/images/hero_family_palace.jpg" alt="Ornate heritage arches and courtyard of City Palace in Udaipur, Rajasthan" referrerpolicy="no-referrer">
+        </div>
+
+        <div class="hero-frame inner-hero-portrait reveal reveal-right" data-parallax="0.18">
+          <img src="./assets/images/hero_pilgrimage_temple.jpg" alt="Kedarnath Temple nestled in the misty Himalayas, Uttarakhand" referrerpolicy="no-referrer">
+        </div>
+
+        <div class="hero-center-content hero-fade-up">
+          <p class="hero-kicker">R P Tours &amp; Travels · Rajkot, Gujarat</p>
+          <h1 class="hero-headline font-500 c-dark-blue">
+            Discover Your <span class="highlight-blue">Next Journey</span> With Our <span class="highlight-blue">Tailor-Made</span> India Packages
+          </h1>
+          <div class="hero-actions">
+            <a href="#travel-packages" class="button-wrapper dark">
+              <span class="button-label">Explore Packages</span>
+              <span class="arrow-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+            <a href="#contact-band" class="hero-secondary-link">Speak With Our Rajkot Desk</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Intro Copy (#travel-packages-intro) -->
+    <section id="travel-packages-intro" class="pad-inline-40">
+      <div class="pad-block-50 intro-grid">
+        <div class="intro-lead text-30 font-400 c-dark-blue reveal">
+          <p>Every family journey begins with <span class="highlight-blue">comfort and trust</span>, and we plan every detail so your loved ones travel without worry.</p>
+          <p>Our domestic tour packages, sacred pilgrimages, air tickets, and handpicked hotels are paced specifically for <span class="highlight-blue">families and senior citizens</span>—with unhurried mornings, clean vegetarian dining, and caring tour assistance.</p>
+          <p>Whether you are seeking blessings at Char Dham and Kashi or a relaxing holiday across Rajasthan and Kerala, our Rajkot travel desk handles everything seamlessly from doorstep to return.</p>
+        </div>
+
+        <div class="intro-sub-right text-22 font-400 c-dark-blue reveal">
+          <p>Explore <span class="highlight-blue">our domestic packages</span>, flight desk, and cosy stays designed around unhurried peace of mind.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Package Filters Bar (#travel-packages-filters) -->
+    <section id="travel-packages-filters" class="pad-inline-40 has-borders">
+      <form id="packages-filter-form" class="filters-form" aria-label="Filter travel packages">
+        <div class="filters-select-wrapper">
+          <label for="filter-category" class="sr-only">Category</label>
+          <select id="filter-category" name="category" class="filters-select">
+            <option value="">All Categories</option>
+            <option value="pilgrimage">Sacred Pilgrimages</option>
+            <option value="family">Family Holidays</option>
+            <option value="senior">Senior Citizen Specials</option>
+          </select>
+        </div>
+
+        <div class="filters-select-wrapper">
+          <label for="filter-style" class="sr-only">Style</label>
+          <select id="filter-style" name="style" class="filters-select">
+            <option value="">All Styles</option>
+            <option value="spiritual">Spiritual &amp; Darshan</option>
+            <option value="heritage">Royal Heritage</option>
+            <option value="nature">Backwaters &amp; Hills</option>
+          </select>
+        </div>
+
+        <div class="filters-select-wrapper">
+          <label for="filter-destination" class="sr-only">Destination</label>
+          <select id="filter-destination" name="destination" class="filters-select">
+            <option value="">All Destinations</option>
+            <option value="uttarakhand">Uttarakhand</option>
+            <option value="gujarat">Gujarat &amp; Saurashtra</option>
+            <option value="rajasthan">Rajasthan</option>
+            <option value="kerala">Kerala</option>
+            <option value="uttar-pradesh">Varanasi &amp; Ayodhya</option>
+            <option value="himachal">Himachal Pradesh</option>
+          </select>
+        </div>
+
+        <div class="filters-select-wrapper">
+          <label for="filter-duration" class="sr-only">Duration</label>
+          <select id="filter-duration" name="duration" class="filters-select">
+            <option value="">All Durations</option>
+            <option value="short">4 – 5 Days</option>
+            <option value="medium">6 – 8 Days</option>
+            <option value="long">9 – 12 Days</option>
+          </select>
+        </div>
+
+        <div class="filters-actions">
+          <button type="button" id="reset-filters-btn" class="filter-reset-btn" hidden>Reset</button>
+          <button id="filters-submit" type="submit" class="button-wrapper style2">
+            <span class="button-label">Filter</span>
+            <span class="arrow-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </form>
+      <div id="filter-status-bar" class="filter-status-bar" aria-live="polite">Showing 6 curated domestic packages from Rajkot &amp; Ahmedabad</div>
+    </section>
+
+    <!-- Curated Travel Packages List (#travel-packages) -->
+    <section id="travel-packages" class="pad-inline-40">
+      <div class="packages-section-head">
+        <h2 class="text-60 font-500 c-dark-blue text-uppercase reveal" style="margin: 0;">Travel Packages</h2>
+        <p class="text-16 c-dark-blue" style="margin: 0; opacity: 0.78;">Domestic India Tours · Senior-Friendly Pacing · Satvik &amp; Jain Meals Available</p>
+      </div>
+
+      <div id="travel-packages-list" class="travel-packages-list">
+        <!-- Package 01 -->
+        <article class="package-item reveal" data-id="char-dham" data-category="pilgrimage senior" data-style="spiritual" data-destination="uttarakhand" data-duration="long">
+          <div class="package-top-row">
+            <div>
+              <h3 class="package-title text-24 font-600 c-dark-blue">
+                <span class="package-num">01</span>
+                <span>Char Dham &amp; Haridwar Senior Yatra</span>
+              </h3>
+              <p class="package-desc text-16">
+                A gentle, spiritually fulfilling pilgrimage across Yamunotri, Gangotri, Kedarnath, and Badrinath with Haridwar Ganga Aarti. Planned with comfortable tempo travellers, elevator-equipped hotels where available, helicopter shuttle coordination for Kedarnath, and an experienced Gujarati &amp; Hindi tour manager.
+              </p>
+              <a href="./pages/plan-your-trip.html?package=Char%20Dham%20%26%20Haridwar%20Senior%20Yatra" class="button-wrapper dark">
+                <span class="button-label">Plan Your Trip</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="package-img-wrap">
+              <img src="./assets/images/hero_pilgrimage_temple.jpg" alt="Kedarnath Temple in Uttarakhand surrounded by Himalayan peaks" referrerpolicy="no-referrer">
+            </div>
+          </div>
+
+          <div class="package-dark-strip text-18">
+            <p><strong>Category:</strong> Sacred Pilgrimages</p>
+            <p><strong>Style:</strong> Spiritual &amp; Darshan</p>
+            <p class="tabular-nums"><strong>Starting From:</strong> ₹44,500 / guest</p>
+          </div>
+
+          <div class="package-specs-grid">
+            <div class="spec-cell">
+              <span class="spec-label">Destination</span>
+              <p class="spec-value">Uttarakhand · Haridwar &amp; Rishikesh</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Duration</span>
+              <p class="spec-value tabular-nums">10 Nights / 11 Days</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Comfort Level</span>
+              <p class="spec-value">Senior Care · Helicopter Option</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Best Months</span>
+              <p class="spec-value">May – June &amp; September – October</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Departures</span>
+              <ul class="package-departures tabular-nums">
+                <li>14/05/2026</li>
+                <li>08/06/2026</li>
+                <li>18/09/2026</li>
+              </ul>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <button type="button" class="button-wrapper style2 view-itinerary-btn" data-package="char-dham">
+                <span class="button-label">View Itinerary</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 02 -->
+        <article class="package-item reveal" data-id="dwarka-somnath" data-category="pilgrimage family senior" data-style="spiritual" data-destination="gujarat" data-duration="short">
+          <div class="package-top-row">
+            <div>
+              <h3 class="package-title text-24 font-600 c-dark-blue">
+                <span class="package-num">02</span>
+                <span>Dwarka, Somnath &amp; Gir Family Circuit</span>
+              </h3>
+              <p class="package-desc text-16">
+                Our signature Saurashtra devotional &amp; family circuit starting right from Rajkot. Covers Dwarkadhish Temple, Bet Dwarka boat transfer assistance, Nageshwar Jyotirlinga, Somnath evening Sound &amp; Light show, and a serene Sasan Gir resort stay with easy AC sedan or Innova Crysta travel.
+              </p>
+              <a href="./pages/plan-your-trip.html?package=Dwarka%2C%20Somnath%20%26%20Gir%20Family%20Circuit" class="button-wrapper dark">
+                <span class="button-label">Plan Your Trip</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="package-img-wrap">
+              <img src="./assets/images/package_dwarka_temple.jpg" alt="Carved stone shikhara of Dwarkadhish Temple in Dwarka, Gujarat" referrerpolicy="no-referrer">
+            </div>
+          </div>
+
+          <div class="package-dark-strip text-18">
+            <p><strong>Category:</strong> Pilgrimage &amp; Family</p>
+            <p><strong>Style:</strong> Spiritual &amp; Darshan</p>
+            <p class="tabular-nums"><strong>Starting From:</strong> ₹16,800 / guest</p>
+          </div>
+
+          <div class="package-specs-grid">
+            <div class="spec-cell">
+              <span class="spec-label">Destination</span>
+              <p class="spec-value">Gujarat · Dwarka, Somnath &amp; Gir</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Duration</span>
+              <p class="spec-value tabular-nums">4 Nights / 5 Days</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Comfort Level</span>
+              <p class="spec-value">Suitable for All Ages · Short Drives</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Best Months</span>
+              <p class="spec-value">October – March &amp; Shravan</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Departures</span>
+              <ul class="package-departures tabular-nums">
+                <li>Every Friday (Rajkot)</li>
+                <li>Custom Private Dates</li>
+              </ul>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <button type="button" class="button-wrapper style2 view-itinerary-btn" data-package="dwarka-somnath">
+                <span class="button-label">View Itinerary</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 03 -->
+        <article class="package-item reveal" data-id="royal-rajasthan" data-category="family senior" data-style="heritage" data-destination="rajasthan" data-duration="medium">
+          <div class="package-top-row">
+            <div>
+              <h3 class="package-title text-24 font-600 c-dark-blue">
+                <span class="package-num">03</span>
+                <span>Royal Rajasthan Heritage Escape</span>
+              </h3>
+              <p class="package-desc text-16">
+                Experience Jaipur, Udaipur, and Jodhpur in unhurried comfort. Enjoy sunset boat rides on Lake Pichola, cosy heritage havelis with ground-floor or lift access, cultural folk evenings, and relaxed daytime sightseeing tailored for three generations traveling together.
+              </p>
+              <a href="./pages/plan-your-trip.html?package=Royal%20Rajasthan%20Heritage%20Escape" class="button-wrapper dark">
+                <span class="button-label">Plan Your Trip</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="package-img-wrap">
+              <img src="./assets/images/service_luxury_hotel.jpg" alt="Rambagh Palace courtyard gardens and sandstone arches in Jaipur" referrerpolicy="no-referrer">
+            </div>
+          </div>
+
+          <div class="package-dark-strip text-18">
+            <p><strong>Category:</strong> Family Holidays</p>
+            <p><strong>Style:</strong> Royal Heritage</p>
+            <p class="tabular-nums"><strong>Starting From:</strong> ₹26,900 / guest</p>
+          </div>
+
+          <div class="package-specs-grid">
+            <div class="spec-cell">
+              <span class="spec-label">Destination</span>
+              <p class="spec-value">Rajasthan · Udaipur, Jodhpur &amp; Jaipur</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Duration</span>
+              <p class="spec-value tabular-nums">6 Nights / 7 Days</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Comfort Level</span>
+              <p class="spec-value">Easy Pace · Lift-Equipped Stays</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Best Months</span>
+              <p class="spec-value">October – March</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Departures</span>
+              <ul class="package-departures tabular-nums">
+                <li>22/11/2026</li>
+                <li>12/12/2026</li>
+                <li>16/01/2027</li>
+              </ul>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <button type="button" class="button-wrapper style2 view-itinerary-btn" data-package="royal-rajasthan">
+                <span class="button-label">View Itinerary</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 04 -->
+        <article class="package-item reveal" data-id="kerala-backwaters" data-category="family senior" data-style="nature" data-destination="kerala" data-duration="medium">
+          <div class="package-top-row">
+            <div>
+              <h3 class="package-title text-24 font-600 c-dark-blue">
+                <span class="package-num">04</span>
+                <span>Kerala Backwaters &amp; Munnar Retreat</span>
+              </h3>
+              <p class="package-desc text-16">
+                Breathe in misty Munnar tea gardens, stroll Thekkady spice plantations, and drift through calm Alleppey backwaters aboard a private wooden houseboat. Includes return flight coordination from Rajkot or Ahmedabad to Kochi and vegetarian-friendly resort dining.
+              </p>
+              <a href="./pages/plan-your-trip.html?package=Kerala%20Backwaters%20%26%20Munnar%20Retreat" class="button-wrapper dark">
+                <span class="button-label">Plan Your Trip</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="package-img-wrap">
+              <img src="./assets/images/package_kerala_backwaters.jpg" alt="Traditional wooden houseboats moored along palm-fringed Alleppey backwaters in Kerala" referrerpolicy="no-referrer">
+            </div>
+          </div>
+
+          <div class="package-dark-strip text-18">
+            <p><strong>Category:</strong> Family &amp; Senior Relaxation</p>
+            <p><strong>Style:</strong> Backwaters &amp; Hills</p>
+            <p class="tabular-nums"><strong>Starting From:</strong> ₹29,500 / guest</p>
+          </div>
+
+          <div class="package-specs-grid">
+            <div class="spec-cell">
+              <span class="spec-label">Destination</span>
+              <p class="spec-value">Kerala · Cochin, Munnar &amp; Alleppey</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Duration</span>
+              <p class="spec-value tabular-nums">5 Nights / 6 Days</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Comfort Level</span>
+              <p class="spec-value">Gentle Pace · Private Houseboat</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Best Months</span>
+              <p class="spec-value">September – March</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Departures</span>
+              <ul class="package-departures tabular-nums">
+                <li>05/12/2026</li>
+                <li>19/12/2026</li>
+                <li>09/01/2027</li>
+              </ul>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <button type="button" class="button-wrapper style2 view-itinerary-btn" data-package="kerala-backwaters">
+                <span class="button-label">View Itinerary</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 05 -->
+        <article class="package-item reveal" data-id="kashi-ayodhya" data-category="pilgrimage senior" data-style="spiritual" data-destination="uttar-pradesh" data-duration="medium">
+          <div class="package-top-row">
+            <div>
+              <h3 class="package-title text-24 font-600 c-dark-blue">
+                <span class="package-num">05</span>
+                <span>Kashi, Ayodhya &amp; Prayagraj Darshan</span>
+              </h3>
+              <p class="package-desc text-16">
+                A deeply reverent spiritual journey covering Ram Janmabhoomi Ayodhya, Triveni Sangam in Prayagraj, and Kashi Vishwanath Corridor in Varanasi. Features wheelchair &amp; e-rickshaw assistance near ghats, reserved evening Ganga Aarti seating, and pure satvik meals.
+              </p>
+              <a href="./pages/plan-your-trip.html?package=Kashi%2C%20Ayodhya%20%26%20Prayagraj%20Darshan" class="button-wrapper dark">
+                <span class="button-label">Plan Your Trip</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="package-img-wrap">
+              <img src="./assets/images/package_kashi_evening.jpg" alt="Evening Ganga Aarti ceremony along the ghats of Varanasi" referrerpolicy="no-referrer">
+            </div>
+          </div>
+
+          <div class="package-dark-strip text-18">
+            <p><strong>Category:</strong> Senior Citizen Specials</p>
+            <p><strong>Style:</strong> Spiritual &amp; Darshan</p>
+            <p class="tabular-nums"><strong>Starting From:</strong> ₹24,800 / guest</p>
+          </div>
+
+          <div class="package-specs-grid">
+            <div class="spec-cell">
+              <span class="spec-label">Destination</span>
+              <p class="spec-value">Uttar Pradesh · Ayodhya, Prayagraj &amp; Kashi</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Duration</span>
+              <p class="spec-value tabular-nums">5 Nights / 6 Days</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Comfort Level</span>
+              <p class="spec-value">Assisted Darshan · E-Cart Transfers</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Best Months</span>
+              <p class="spec-value">October – April</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Departures</span>
+              <ul class="package-departures tabular-nums">
+                <li>27/12/2026</li>
+                <li>20/01/2027</li>
+                <li>14/02/2027</li>
+              </ul>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <button type="button" class="button-wrapper style2 view-itinerary-btn" data-package="kashi-ayodhya">
+                <span class="button-label">View Itinerary</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 06 -->
+        <article class="package-item reveal" data-id="himachal-retreat" data-category="family" data-style="nature" data-destination="himachal" data-duration="medium">
+          <div class="package-top-row">
+            <div>
+              <h3 class="package-title text-24 font-600 c-dark-blue">
+                <span class="package-num">06</span>
+                <span>Shimla, Manali &amp; Pine Valley Escape</span>
+              </h3>
+              <p class="package-desc text-16">
+                Crisp mountain air, pine-lined promenades on Shimla Mall Road, Solang Valley scenic views, and cosy mountain lodges with heated rooms. Designed for summer family vacations and grandparents looking for a peaceful break from the Gujarat heat.
+              </p>
+              <a href="./pages/plan-your-trip.html?package=Shimla%2C%20Manali%20%26%20Pine%20Valley%20Escape" class="button-wrapper dark">
+                <span class="button-label">Plan Your Trip</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+            <div class="package-img-wrap">
+              <img src="./assets/images/package_manali_valley.jpg" alt="Crystal clear Beas river flowing through pine-covered Manali valley in Himachal Pradesh" referrerpolicy="no-referrer">
+            </div>
+          </div>
+
+          <div class="package-dark-strip text-18">
+            <p><strong>Category:</strong> Family Holidays</p>
+            <p><strong>Style:</strong> Backwaters &amp; Hills</p>
+            <p class="tabular-nums"><strong>Starting From:</strong> ₹28,400 / guest</p>
+          </div>
+
+          <div class="package-specs-grid">
+            <div class="spec-cell">
+              <span class="spec-label">Destination</span>
+              <p class="spec-value">Himachal · Shimla, Kullu &amp; Manali</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Duration</span>
+              <p class="spec-value tabular-nums">7 Nights / 8 Days</p>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Comfort Level</span>
+              <p class="spec-value">Family Comfort · Heated Rooms</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Best Months</span>
+              <p class="spec-value">March – June &amp; October – January</p>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <span class="spec-label">Departures</span>
+              <ul class="package-departures tabular-nums">
+                <li>10/04/2027</li>
+                <li>02/05/2027</li>
+                <li>21/05/2027</li>
+              </ul>
+            </div>
+            <div class="spec-cell no-border-bottom">
+              <button type="button" class="button-wrapper style2 view-itinerary-btn" data-package="himachal-retreat">
+                <span class="button-label">View Itinerary</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div id="empty-packages-state" class="empty-packages-state" hidden>
+        <h3 class="text-26 font-600 c-dark-blue" style="margin: 0 0 10px;">No exact package matches those filters</h3>
+        <p class="text-16" style="margin: 0 0 20px;">Try clearing a filter, or let our Rajkot travel desk craft a custom family itinerary for you.</p>
+        <button type="button" id="empty-reset-btn" class="button-wrapper dark">
+          <span class="button-label">Show All Packages</span>
+          <span class="arrow-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Flights, Hotels & Pilgrimage Care Accordion (#services-section) -->
+    <section id="services-section" class="pad-inline-40">
+      <div class="services-header">
+        <div>
+          <p class="text-18 font-600 c-light-blue" style="margin: 0 0 8px;">Complete Travel Coordination</p>
+          <h2 class="text-48 font-500 c-dark-blue reveal" style="margin: 0;">Flights, Hotels &amp; Senior Care</h2>
+        </div>
+        <p class="text-16" style="max-width: 44ch; margin: 0;">
+          Beyond curated tour packages, we handle every ticket, hotel check-in, and special assistance request with personal care.
+        </p>
+      </div>
+
+      <div class="services-accordion-wrapper">
+        <!-- Service 01: Flights -->
+        <div class="service-accordion is-active" tabindex="0" role="button" aria-expanded="true">
+          <div class="service-accordion-head">
+            <div class="service-accordion-title-group">
+              <span class="service-accordion-num">01</span>
+              <h3 class="service-accordion-title">Domestic &amp; International Flights</h3>
+            </div>
+            <span class="service-plus-icon" aria-hidden="true"></span>
+          </div>
+          <div class="service-accordion-body">
+            <div class="service-accordion-collapse">
+              <div class="service-accordion-inner">
+                <div class="accordion-img">
+                  <img src="./assets/images/service_sky_clouds.jpg" alt="Airplane wing flying over serene blue morning sky" referrerpolicy="no-referrer">
+                </div>
+                <div class="accordion-copy">
+                  <p class="text-16">
+                    Smooth air travel from Rajkot (Hirasar Airport), Ahmedabad, and Mumbai across India and abroad. We pre-book comfortable aisle seats, senior citizen fare concessions, wheelchair support at terminals, and meal preferences on every PNR.
+                  </p>
+                  <ul class="accordion-highlights">
+                    <li>Senior Citizen Fare Discounts</li>
+                    <li>Wheelchair &amp; Meet-Assist</li>
+                    <li>24/7 Rescheduling Help</li>
+                  </ul>
+                  <a href="./pages/flights.html" class="button-wrapper dark">
+                    <span class="button-label">Explore Flight Desk</span>
+                    <span class="arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 02: Hotels -->
+        <div class="service-accordion" tabindex="0" role="button" aria-expanded="false">
+          <div class="service-accordion-head">
+            <div class="service-accordion-title-group">
+              <span class="service-accordion-num">02</span>
+              <h3 class="service-accordion-title">Cosy Family &amp; Heritage Hotels</h3>
+            </div>
+            <span class="service-plus-icon" aria-hidden="true"></span>
+          </div>
+          <div class="service-accordion-body">
+            <div class="service-accordion-collapse">
+              <div class="service-accordion-inner">
+                <div class="accordion-img">
+                  <img src="./assets/images/service_luxury_hotel.jpg" alt="Courtyard lawn and arched veranda at a heritage hotel in Jaipur" referrerpolicy="no-referrer">
+                </div>
+                <div class="accordion-copy">
+                  <p class="text-16">
+                    Handpicked 3-star, 4-star, and heritage properties across India vetted for cleanliness, quiet surroundings, elevator or ground-floor room availability, and warm vegetarian &amp; Jain kitchen standards.
+                  </p>
+                  <ul class="accordion-highlights">
+                    <li>Ground-Floor &amp; Lift Access</li>
+                    <li>Pure Veg &amp; Jain Dining</li>
+                    <li>Close to Temples &amp; Lakes</li>
+                  </ul>
+                  <a href="./pages/hotels.html" class="button-wrapper dark">
+                    <span class="button-label">Browse Hotel Stays</span>
+                    <span class="arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 03: Pilgrimages -->
+        <div class="service-accordion" tabindex="0" role="button" aria-expanded="false">
+          <div class="service-accordion-head">
+            <div class="service-accordion-title-group">
+              <span class="service-accordion-num">03</span>
+              <h3 class="service-accordion-title">Specialized Pilgrimages &amp; Senior Care</h3>
+            </div>
+            <span class="service-plus-icon" aria-hidden="true"></span>
+          </div>
+          <div class="service-accordion-body">
+            <div class="service-accordion-collapse">
+              <div class="service-accordion-inner">
+                <div class="accordion-img">
+                  <img src="./assets/images/hero_pilgrimage_temple.jpg" alt="Kedarnath Temple in Uttarakhand" referrerpolicy="no-referrer">
+                </div>
+                <div class="accordion-copy">
+                  <p class="text-16">
+                    From Jyotirlinga circuits and Char Dham to Kashi-Ayodhya-Prayagraj, our pilgrimages are crafted with unhurried morning schedules, clean AC coaches, temple darshan guidance, and caring tour escorts who treat your parents like family.
+                  </p>
+                  <ul class="accordion-highlights">
+                    <li>Unhurried Daily Timings</li>
+                    <li>Gujarati &amp; Hindi Escorts</li>
+                    <li>Doorstep Coach &amp; Rail Pickups</li>
+                  </ul>
+                  <a href="./pages/plan-your-trip.html?package=Custom%20Pilgrimage%20Yatra" class="button-wrapper dark">
+                    <span class="button-label">Request Custom Yatra</span>
+                    <span class="arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Quick Inquiry Band (#contact-band) -->
+    <section id="contact-band" class="pad-inline-40 t-border">
+      <div class="contact-split">
+        <div class="contact-info-panel reveal">
+          <div>
+            <p class="text-16 font-600 c-light-blue" style="margin: 0 0 10px;">Visit or Call Us</p>
+            <h2 class="text-40 font-500 c-dark-blue" style="margin: 0 0 16px;">A Warm, Personal Travel Desk in Rajkot</h2>
+            <p class="text-16" style="margin: 0; opacity: 0.85;">
+              Sit down with us over tea to plan your family holiday, senior citizen pilgrimage, or flight and hotel bookings with transparent pricing.
+            </p>
+          </div>
+
+          <ul class="contact-detail-list">
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">Rajkot Office Address</span>
+              <div class="contact-detail-value">
+                Dhebar Road, Opposite Mehta Petrol Pump, Atika Industrial Area, Bhakti Nagar, Rajkot, Gujarat 360002
+              </div>
+            </li>
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">Directions &amp; Reviews</span>
+              <div class="contact-detail-value">
+                <a href="https://maps.app.goo.gl/gvNuukCxGhKwdJrs9" target="_blank" rel="noopener noreferrer">Open R P Tours &amp; Travels on Google Maps &rarr;</a>
+              </div>
+            </li>
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">Instagram Updates</span>
+              <div class="contact-detail-value">
+                <a href="https://www.instagram.com/rptourstravels9/" target="_blank" rel="noopener noreferrer">@rptourstravels9</a>
+              </div>
+            </li>
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">Office Hours</span>
+              <div class="contact-detail-value tabular-nums">Monday – Saturday · 10:00 AM to 7:30 PM</div>
+            </li>
+          </ul>
+        </div>
+
+        <div id="form" class="reveal">
+          <p class="text-16 font-600 c-light-blue" style="margin: 0 0 8px;">Quick Inquiry</p>
+          <h3 class="text-30 font-500 c-dark-blue" style="margin: 0 0 24px;">Tell Us Where You’d Like to Go</h3>
+
+          <form class="inquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="home-name">Full Name *</label>
+                <input id="home-name" name="name" type="text" placeholder="e.g. Rajeshbhai Patel" required>
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="home-phone">Mobile / WhatsApp Number *</label>
+                <input id="home-phone" name="phone" type="tel" placeholder="+91 98XXX XXXXX" required>
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="home-service">What Do You Need?</label>
+                <select id="home-service" name="service">
+                  <option value="Domestic Tour Package">Domestic Tour Package</option>
+                  <option value="Senior Citizen Pilgrimage">Senior Citizen Pilgrimage</option>
+                  <option value="Flight Tickets">Flight Tickets</option>
+                  <option value="Hotel Bookings">Hotel Bookings</option>
+                  <option value="Complete Family Holiday">Complete Family Holiday</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="home-travellers">Travellers &amp; Preferred Month</label>
+                <input id="home-travellers" name="travellers" type="text" placeholder="e.g. 4 adults (2 seniors) · November">
+              </div>
+
+              <div class="form-field full-span">
+                <label for="home-notes">Notes or Special Preferences</label>
+                <textarea id="home-notes" name="notes" placeholder="Share preferred departure city (Rajkot/Ahmedabad), Jain/Satvik meals, wheelchair assistance, or destination ideas..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-footer-row">
+              <p class="text-14" style="margin: 0; opacity: 0.72;">Zero spam. We reply personally during office hours.</p>
+              <button type="submit" class="button-wrapper style2 dark-style2">
+                <span class="button-label">Send Inquiry</span>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <div class="form-success-banner" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Itinerary Slide-Over Drawer -->
+  <div id="itinerary-backdrop" class="itinerary-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="itinerary-drawer" class="itinerary-drawer" aria-hidden="true" aria-labelledby="drawer-package-title" role="dialog" aria-modal="true">
+    <div class="drawer-header">
+      <div>
+        <p id="drawer-package-meta" class="text-14 font-600 c-light-blue" style="margin: 0 0 6px;"></p>
+        <h3 id="drawer-package-title" class="text-26 font-600 c-dark-blue" style="margin: 0;"></h3>
+      </div>
+      <button type="button" id="drawer-close-btn" class="drawer-close-btn" aria-label="Close itinerary">&times;</button>
+    </div>
+    <p id="drawer-package-summary" class="text-16" style="margin: 0;"></p>
+    <ul id="drawer-day-list" class="drawer-day-list"></ul>
+    <div style="margin-top: auto; padding-top: 12px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;">
+      <span id="drawer-package-price" class="text-20 font-600 c-dark-blue tabular-nums"></span>
+      <a id="drawer-book-link" href="./pages/plan-your-trip.html" class="button-wrapper dark">
+        <span class="button-label">Customize &amp; Book</span>
+        <span class="arrow-circle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 17L17 7M17 7H9M17 7V15" stroke="#FEF8ED" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Atmospheric Gradient Footer -->
+  <footer class="site-footer" style="background-image: url('./assets/images/service_sky_clouds.jpg');">
+    <div class="footer-gradient">
+      <div class="footer-inner">
+        <h2 class="text-24 font-600 c-white" style="margin: 0;">Get in touch</h2>
+
+        <nav aria-label="Footer Navigation">
+          <ul class="footer-social-list">
+            <li><a href="#travel-packages">Travel Packages</a></li>
+            <li><a href="./pages/flights.html">Flight Desk</a></li>
+            <li><a href="./pages/hotels.html">Hotel Stays</a></li>
+            <li><a href="./pages/contact.html">Contact Us</a></li>
+            <li><a href="https://www.instagram.com/rptourstravels9/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://maps.app.goo.gl/gvNuukCxGhKwdJrs9" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact-links">
+          <a href="./pages/contact.html" class="footer-big-link text-36">Dhebar Road, Bhakti Nagar, Rajkot 360002</a>
+          <div class="footer-phone-row text-30">
+            <span>Instagram | <a href="https://www.instagram.com/rptourstravels9/" target="_blank" rel="noopener noreferrer">@rptourstravels9</a></span>
+            <span>Directions | <a href="https://maps.app.goo.gl/gvNuukCxGhKwdJrs9" target="_blank" rel="noopener noreferrer">View on Google Maps</a></span>
+          </div>
+        </div>
+
+        <div class="footer-copyright">
+          <p style="margin: 0;">&copy; 2026 R P Tours &amp; Travels · Rajkot, Gujarat</p>
+          <p style="margin: 0;">Family Tours · Sacred Pilgrimages · Flights &amp; Hotels</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
